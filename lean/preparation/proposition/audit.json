@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An ear at a straight boundary subdivision would have zero area.",
+      "clause": "collinear",
+      "conclusion": "A common mesh preserves the boundary cycle. This independently verifies the obstruction.",
+      "definitions": "Three distinct labels with zero determinant witness collinearity. Separate nonzero determinants ensure both sets span the plane.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "Distinct points span the plane while at least one triple is collinear.",
+      "nonvacuity": "The two nine point examples have genuine triangular hulls and all nine points on the boundary.",
+      "quantifiers": "One pair of full dimensional configurations must exclude every permutation.",
+      "scope_and_credit": "The original attribution is retained and the revised later reference gives a separate six point obstruction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An ear at a straight boundary subdivision would have zero area.",
+      "clause": "failure",
+      "conclusion": "A common mesh preserves the boundary cycle. This independently verifies the obstruction.",
+      "definitions": "Negating the existence of a permutation excludes all possible common meshes.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "Distinct points span the plane while at least one triple is collinear.",
+      "nonvacuity": "The two nine point examples have genuine triangular hulls and all nine points on the boundary.",
+      "quantifiers": "One pair of full dimensional configurations must exclude every permutation.",
+      "scope_and_credit": "The original attribution is retained and the revised later reference gives a separate six point obstruction.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b1ebae4f43f5e262a909147544021a8e399294b1f3cc5ec2db75e216ed329f54",
+  "repository": "lean4human/L4H-20261216-112701-BA5E-FailureOfCompatibleTriangulationWithCollinearPoints",
+  "reviewer_operation": "site-review-0ugnDqLm-qjf4mS0rlJ6kfhZrUyEqUDXpv6OE5nwb7w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Place nine distinct boundary points on each of two triangles. Give the corners cyclic indices zero, one, two on the first and zero, three, six on the second. Every triangulation has two nonadjacent ears, and an ear must be a strict corner. The first therefore needs ears at cyclic distance two, impossible on the second. A common mesh preserves the boundary cycle. This independently verifies the obstruction.",
+  "source_digest": "2eae6fb3ecda0c4259eb09847c4c9aa7f097a45d4396cbd56755a9d90ae674ec",
+  "target_id": "proposition"
+}
