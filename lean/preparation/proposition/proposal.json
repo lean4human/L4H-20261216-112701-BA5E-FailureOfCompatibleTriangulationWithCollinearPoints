@@ -1,0 +1,84 @@
+{
+  "clauses": [
+    {
+      "excerpt": "not in general position",
+      "id": "collinear",
+      "lean_fragment": "((∃ i j k, i ≠ j ∧ j ≠ k ∧ k ≠ i ∧ ctDet (p i) (p j) (p k) = 0) ∨\n      (∃ i j k, i ≠ j ∧ j ≠ k ∧ k ≠ i ∧ ctDet (q i) (q j) (q k) = 0))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "sometimes {\\sc no}",
+      "id": "failure",
+      "lean_fragment": "¬ ∃ f : Fin n ≃ Fin n, ctCompatible p (q ∘ f)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-e9a8d27f379877f31e1fb5978b1478b2e9cff61e",
+  "reading": {
+    "en": {
+      "contribution": "This separates boundary cardinality from the effect of collinearities on permissible edges.",
+      "credit": "The Open Problems Project credits Aichholzer, Aurenhammer, Hurtado and Krasser. Barnson and coauthors give a six-point counterexample using the possible degrees of hull vertices.",
+      "motivation": "A nine-point fan and a triangle with two added points per side distinguish the possible adjacency structures.",
+      "statement": "There exist two equally large planar sets spanning the plane with equal numbers of points on their hull boundaries, at least one containing a collinear triple, for which no vertex bijection gives compatible triangulations.",
+      "title": "Failure of compatible triangulation without general position"
+    },
+    "zh": {
+      "contribution": "该结果区分了边界点数与共线性对可用边的影响。",
+      "credit": "开放问题项目将原反例归于 Aichholzer、Aurenhammer、Hurtado 和 Krasser。Barnson 等人比较凸包顶点的可能度数，给出一个六点反例。",
+      "motivation": "九点扇形剖分与每条边各有两个附加点的三角形具有不同的可能邻接结构。",
+      "statement": "存在两组总点数相同、各自张成平面且凸包边界上的点数相同的点集，其中至少一组有三点共线。任意顶点配对都无法使它们得到兼容的三角剖分。",
+      "title": "允许共线时兼容三角剖分可能不存在"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-112701-BA5E-FailureOfCompatibleTriangulationWithCollinearPoints",
+  "review_scope": {
+    "boundary_cases": "A nonzero determinant on some triple in each set rules out an entirely collinear input. Coincident points are excluded.",
+    "correspondence": {
+      "conclusion": "The negation ranges over every relabelling and every possible common mesh.",
+      "correspondence": "Weak supporting inequalities count even labels in side interiors. The mesh condition prohibits a skipped label inside an edge, since the triangle containing that label must meet the first triangle along the common labelled face.",
+      "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points. The zero determinant uses three different labels in an injective point map and therefore tests three distinct positions.",
+      "hypotheses": "Count every boundary point, including those in the relative interior of a side. All original points occur as vertices of nondegenerate triangles. There are no added points.",
+      "reviewer": "site-review-0ugnDqLm-qjf4mS0rlJ6kfhZrUyEqUDXpv6OE5nwb7w",
+      "scope": "Both inputs span the plane and all labels correspond to distinct positions. The failure arises with a genuine collinear triple in at least one set. Barnson and coauthors' hull-degree obstruction also excludes correspondence with reversed orientation.",
+      "source_statement": "There exist two equally large planar sets spanning the plane with equal numbers of points on their hull boundaries, at least one containing a collinear triple, for which no vertex bijection gives compatible triangulations."
+    },
+    "dependencies": "Mathlib convex hull and finite cardinality. Nondegenerate cells meeting face to face account for collinearities directly.",
+    "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+    "nonvacuity": "Use nine distinct boundary points on each triangle. The first set consists of the eight points with integer abscissas zero through seven on the horizontal axis and the apex at (0,7). Every nondegenerate face uses the apex, so it is adjacent to all remaining vertices. The second set has the nine lattice boundary points of the triangle with corners (0,0), (3,0), and (0,3). Every vertex lies on a side with a further vertex separated from it by another boundary point. A mesh edge cannot skip that intermediate vertex, so no vertex is adjacent to every other vertex. Both sets have nine hull-boundary points.",
+    "preparer": "site-publication-e9a8d27f379877f31e1fb5978b1478b2e9cff61e",
+    "reviewer": "site-review-0ugnDqLm-qjf4mS0rlJ6kfhZrUyEqUDXpv6OE5nwb7w",
+    "source_sha256": "2eae6fb3ecda0c4259eb09847c4c9aa7f097a45d4396cbd56755a9d90ae674ec",
+    "target_digest": "da5238d91ae4646b3ac0c5eb6fc2a471e8014321e63f8de0ae11570be6882365"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oswin Aichholzer",
+      "Franz Aurenhammer",
+      "Ferran Hurtado",
+      "Hannes Krasser"
+    ],
+    "locator": "Problem 38, Partial and Related Results, failure with collinearities",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project credits Aichholzer, Aurenhammer, Hurtado and Krasser. Barnson and coauthors give a six-point counterexample using the possible degrees of hull vertices.",
+    "revision": "e9a8d27f379877f31e1fb5978b1478b2e9cff61e",
+    "sha256": "2eae6fb3ecda0c4259eb09847c4c9aa7f097a45d4396cbd56755a9d90ae674ec"
+  },
+  "source_digest": "2eae6fb3ecda0c4259eb09847c4c9aa7f097a45d4396cbd56755a9d90ae674ec",
+  "sources": {
+    "README.md": {
+      "sha256": "2eae6fb3ecda0c4259eb09847c4c9aa7f097a45d4396cbd56755a9d90ae674ec"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.Data.Set.Card\n\nabbrev CTPoint := ℝ × ℝ\n\ndef ctDet (a b c : CTPoint) : ℝ :=\n  (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1)\n\ndef ctArea {I : Type} (p : I → CTPoint) (S : Set I) : Set CTPoint :=\n  convexHull ℝ (p '' S)\n\ndef ctMesh {I : Type} (p : I → CTPoint) (R : Set CTPoint) (T : Set (Set I)) : Prop :=\n  Function.Injective p ∧\n  (∀ S ∈ T, ∃ a b c, S = {a,b,c} ∧ ctDet (p a) (p b) (p c) ≠ 0) ∧\n  (∀ i, ∃ S ∈ T, i ∈ S) ∧\n  (∀ x, x ∈ R ↔ ∃ S ∈ T, x ∈ ctArea p S) ∧\n  ∀ S ∈ T, ∀ U ∈ T, ctArea p S ∩ ctArea p U = ctArea p (S ∩ U)\n\ndef ctGeneral {I : Type} (p : I → CTPoint) : Prop :=\n  Function.Injective p ∧\n  ∀ i j k, i ≠ j → j ≠ k → k ≠ i → ctDet (p i) (p j) (p k) ≠ 0\n\ndef ctBoundary {I : Type} (p : I → CTPoint) : Set I :=\n  {i | ∃ u v : ℝ, (u ≠ 0 ∨ v ≠ 0) ∧\n    ∀ j, u * (p j).1 + v * (p j).2 ≤ u * (p i).1 + v * (p i).2}\n\ndef ctCompatible {I : Type} (p q : I → CTPoint) : Prop :=\n  ∃ T, ctMesh p (convexHull ℝ (Set.range p)) T ∧\n    ctMesh q (convexHull ℝ (Set.range q)) T\n\ndef wishpool_target_prop : Prop :=\n  ∃ (n : ℕ) (p q : Fin n → CTPoint),\n    Function.Injective p ∧ Function.Injective q ∧\n    (∃ i j k, ctDet (p i) (p j) (p k) ≠ 0) ∧\n    (∃ i j k, ctDet (q i) (q j) (q k) ≠ 0) ∧\n    ((∃ i j k, i ≠ j ∧ j ≠ k ∧ k ≠ i ∧ ctDet (p i) (p j) (p k) = 0) ∨\n      (∃ i j k, i ≠ j ∧ j ≠ k ∧ k ≠ i ∧ ctDet (q i) (q j) (q k) = 0)) ∧\n    (ctBoundary p).ncard = (ctBoundary q).ncard ∧\n    ¬ ∃ f : Fin n ≃ Fin n, ctCompatible p (q ∘ f)",
+    "state": "preparing",
+    "target_digest": "da5238d91ae4646b3ac0c5eb6fc2a471e8014321e63f8de0ae11570be6882365"
+  },
+  "target_id": "proposition"
+}
